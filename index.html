@@ -7,14 +7,16 @@
   <meta name="description" content="Privacy Policy for Elnadorgi, an accessibility app for reading notifications and missed calls using voice commands.">
   <style>
     :root {
-      color-scheme: light;
-      --bg: #f7f7f2;
-      --ink: #17211d;
-      --muted: #56615c;
-      --line: #d9ded8;
-      --accent: #156f5b;
-      --surface: #ffffff;
-      --surface-strong: #edf5f1;
+      color-scheme: dark;
+      --bg: #131313;
+      --ink: #e2e2e2;
+      --muted: #b9b9b9;
+      --line: #343434;
+      --accent: #eaea00;
+      --accent-soft: rgba(234, 234, 0, 0.12);
+      --surface: #1f1f1f;
+      --surface-strong: #2a2a2a;
+      --success: #00e676;
     }
 
     * {
@@ -32,16 +34,17 @@
     main {
       width: min(920px, calc(100% - 32px));
       margin: 0 auto;
-      padding: 48px 0 64px;
+      padding: 48px 0 56px;
     }
 
     .hero {
-      padding: 36px 0 26px;
-      border-bottom: 1px solid var(--line);
+      padding: 36px 0 28px;
+      border-bottom: 2px solid var(--accent);
     }
 
     .app-name {
-      margin: 0 0 10px;
+      margin: 0 0 12px;
+      color: var(--accent);
       font-size: clamp(34px, 6vw, 64px);
       line-height: 1;
       font-weight: 800;
@@ -59,9 +62,9 @@
       display: inline-block;
       margin-top: 22px;
       padding: 8px 12px;
-      color: #0d4d3f;
-      background: var(--surface-strong);
-      border: 1px solid #c8e0d7;
+      color: #000000;
+      background: var(--accent);
+      border: 1px solid var(--accent);
       border-radius: 6px;
       font-size: 14px;
       font-weight: 700;
@@ -74,6 +77,7 @@
 
     h2 {
       margin: 0 0 14px;
+      color: #ffffff;
       font-size: 26px;
       line-height: 1.2;
     }
@@ -116,6 +120,7 @@
       border: 1px solid var(--line);
       border-left: 5px solid var(--accent);
       border-radius: 8px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
     }
 
     .arabic .notice {
@@ -123,14 +128,13 @@
       border-right: 5px solid var(--accent);
     }
 
-    footer {
-      padding-top: 28px;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
     a {
       color: var(--accent);
+      font-weight: 700;
+    }
+
+    strong {
+      color: #ffffff;
     }
 
     @media (max-width: 640px) {
@@ -261,9 +265,6 @@
       <p>&#x0625;&#x0630;&#x0627; &#x0643;&#x0627;&#x0646; &#x0644;&#x062F;&#x064A;&#x0643; &#x0623;&#x064A; &#x0633;&#x0624;&#x0627;&#x0644; &#x0628;&#x062E;&#x0635;&#x0648;&#x0635; &#x0633;&#x064A;&#x0627;&#x0633;&#x0629; &#x0627;&#x0644;&#x062E;&#x0635;&#x0648;&#x0635;&#x064A;&#x0629;&#x060C; &#x064A;&#x0645;&#x0643;&#x0646;&#x0643; &#x0627;&#x0644;&#x062A;&#x0648;&#x0627;&#x0635;&#x0644; &#x0645;&#x0639; &#x0645;&#x0637;&#x0648;&#x0631; &#x0627;&#x0644;&#x062A;&#x0637;&#x0628;&#x064A;&#x0642; &#x0639;&#x0628;&#x0631; &#x0627;&#x0644;&#x0628;&#x0631;&#x064A;&#x062F; &#x0627;&#x0644;&#x0625;&#x0644;&#x0643;&#x062A;&#x0631;&#x0648;&#x0646;&#x064A;: <a href="mailto:md.mahmoud14@gmail.com">md.mahmoud14@gmail.com</a>.</p>
     </section>
 
-    <footer>
-      <p>This page is provided for the Google Play listing of Elnadorgi.</p>
-    </footer>
   </main>
 </body>
 </html>
